@@ -106,4 +106,4 @@ Er zijn geen dependencies. `chrome.js` bestuurt de browser, `shoot.js` doet de r
 node --test
 ```
 
-Nieuwe versie uitbrengen: verplaats de tag `v1` naar de nieuwe commit. Alle apps gebruiken die dan vanzelf.
+Nieuwe versie uitbrengen: zet de branch `v1` op de nieuwe commit met `git push origin main:v1`. Alle apps gebruiken die dan vanzelf.
