@@ -25,6 +25,7 @@ Maakt na elke wijziging nieuwe screenshots van een webapp en zet ze in de README
    on:
      push:
        branches: [main]
+     pull_request:
      workflow_dispatch:
    permissions:
      contents: write
